@@ -24,37 +24,12 @@ A modern **Expense Tracker** built using the **MERN Stack** that allows users to
 
 ## 🎥 Demo
 
-> 📹 **Watch the project demo**
+https://drive.google.com/file/d/1il--qw7mOsiKrJ1nLIgteTigAxICH4dg/view?usp=sharing
 
-Upload your video to YouTube (or GitHub Releases) and add it like this:
 
-[![Watch Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtu.be/YOUR_VIDEO_ID)
-
-or simply
-
-**Demo Video:** https://youtu.be/YOUR_VIDEO_ID
 
 ---
 
-## 📸 Screenshots
-
-### 🔐 Login Page
-
-![Login](images/login.png)
-
----
-
-### 📊 Dashboard
-
-![Dashboard](images/dashboard.png)
-
----
-
-### ➕ Add Expense
-
-![Add Expense](images/add-expense.png)
-
----
 
 ## 🛠️ Tech Stack
 
